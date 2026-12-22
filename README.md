@@ -11,9 +11,6 @@ Collaborate with sales, marketing, product, and implementation teams
 
 Spot market opportunities at both operational and strategic levels
 
-🚀 Currently @ Hosted Power
-At Hosted Power, we deliver high-performance managed hosting with a focus on speed, stability, and scalability — tailored for demanding applications like Odoo, Magento, and Laravel. We take pride in offering a premium infrastructure experience with fast support and deep technical expertise.
-
 🤝 I’m not your typical hard-seller — I thrive on trust, curiosity, and creative thinking. My approach is all about connecting the dots and making things happen.
 
 🌐 Let's connect or collaborate:
